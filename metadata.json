@@ -1,0 +1,8 @@
+
+{
+  "name": "Karima Elderly Care",
+  "description": "Professional minimalistic elderly care on-demand platform.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
