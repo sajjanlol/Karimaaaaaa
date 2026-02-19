@@ -1,0 +1,23 @@
+html,
+body,
+#root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* Provide a safe default background in case inline styles change */
+body {
+    background: #fff;
+}
+
+/* Ensure app uses full height */
+#root {
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+}
